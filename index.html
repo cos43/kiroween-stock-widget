@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>stock-widget</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>stock-widget</h1>
+    <span id="badge" class="badge">…</span>
+    <span id="updated" class="muted"></span>
+    <button id="refresh" type="button">Refresh</button>
+  </header>
+
+  <div id="banner" class="banner" role="alert" hidden></div>
+
+  <form id="add-form" autocomplete="off">
+    <input name="symbol" placeholder="Symbol (AAPL)" required maxlength="12" aria-label="Symbol">
+    <input name="shares" type="number" step="any" min="0" placeholder="Shares" required aria-label="Shares">
+    <input name="cost" type="number" step="any" min="0" placeholder="Cost price" required aria-label="Cost price">
+    <input name="trigger" type="number" step="any" min="0" placeholder="Trigger line (optional)" aria-label="Trigger line">
+    <button type="submit">Add</button>
+  </form>
+  <p id="form-error" class="error" hidden></p>
+
+  <table>
+    <thead><tr>
+      <th>Symbol</th><th>Shares</th><th>Cost</th><th>Price</th><th>Market value</th>
+      <th>P/L</th><th>P/L %</th><th>Trigger</th><th></th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+    <tfoot id="totals"></tfoot>
+  </table>
+  <p class="muted note">Holdings are stored only in your browser. Demo data is fictional. Not financial advice.</p>
+</main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
