@@ -1,0 +1,20 @@
+name: refresh-quotes
+on:
+  schedule:
+    - cron: '*/15 13-21 * * 1-5'   # every 15 min, ~US market hours (UTC), Mon-Fri
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  quotes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch quotes (server-side curl, keyless)
+        run: ./scripts/fetch-quotes.sh
+      - name: Commit quotes.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add quotes.json
+          git diff --cached --quiet || (git commit -m "chore: refresh quotes" && git push)
