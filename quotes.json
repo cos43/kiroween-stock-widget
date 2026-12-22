@@ -1,34 +1,34 @@
 {
-  "asOf": "2026-12-22T02:46:29Z",
+  "asOf": "2026-12-22T19:43:48Z",
   "source": "yahoo-chart (public, keyless)",
   "quotes": {
     "AAPL": {
-      "price": 342.01,
-      "marketTime": 1797886801
+      "price": 341.94,
+      "marketTime": 1797968626
     },
     "MSFT": {
-      "price": 458.76,
-      "marketTime": 1797886801
+      "price": 457.646,
+      "marketTime": 1797968626
     },
     "NVDA": {
-      "price": 141.44,
-      "marketTime": 1797886800
+      "price": 135.5,
+      "marketTime": 1797968627
     },
     "TSLA": {
-      "price": 391.54,
-      "marketTime": 1797886801
+      "price": 392.41,
+      "marketTime": 1797968626
     },
     "KO": {
-      "price": 92.78,
-      "marketTime": 1797886802
+      "price": 93.19,
+      "marketTime": 1797968622
     },
     "AMZN": {
-      "price": 269.62,
-      "marketTime": 1797886801
+      "price": 272.25,
+      "marketTime": 1797968626
     },
     "GOOGL": {
-      "price": 290.16,
-      "marketTime": 1797886801
+      "price": 289.53,
+      "marketTime": 1797968624
     }
   }
 }
